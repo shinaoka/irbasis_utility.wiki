@@ -7,6 +7,6 @@
 | info/Nsvalues   | _int_                             | Number of singular values                                 | 
 | info/freqs      | _int_(Nfreqs, 2)                  | Sampling frequency points                                 | 
 | data/S          | _double_(Nsvalues)                | Singular values                                           | 
-| data/U          | _double_(2*Nfreqs, Nsvalues)      | Left singular vectors                                     | 
-| data/Vh         | _double_(2 * 12 * Nl**2, Nsvalues)| Left singular vectors  (transposed)                       | 
+| data/U          | _double_(2, Nfreqs, Nsvalues)      | Left singular vectors                                     | 
+| data/Vh         | _double_(2, 12, Nl**2, Nsvalues)| Left singular vectors  (transposed)                       | 
 
