@@ -1,7 +1,7 @@
 | Dataset         | Type and dimensions               | Description                                               |
 |-----------------|-----------------------------------|-----------------------------------------------------------|
 | info/Lambda     | _double_                          | Dimensionless parameter                                   |  
-| info/boson_freq | _int_                             | Boson frequency                                           |
+| info/boson_freq | _int_                             | Bosonic frequency                                         |
 | info/Nl         | _int_                             | Linear dimension of basis                                 | 
 | info/Nfreqs     | _int_                             | Number of sampling frequency points                       | 
 | info/Nsvalues   | _int_                             | Number of singular values                                 | 
